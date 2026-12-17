@@ -1,0 +1,270 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bake {
+    width: 100%;
+    min-height: 90vh;
+    background: linear-gradient(120deg, #fff0f2, #f9e4e8, #fcecef);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 7%;
+    overflow: hidden;
+}
+
+
+
+.con {
+    width: 48%;
+    padding-left: 2%;
+    animation: slideLeft 1s ease;
+}
+
+.welcome-tag {
+    display: inline-block;
+    background: #fff;
+    color: #a65356;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(130, 58, 54, 0.08);
+}
+
+.con h1 {
+    color: #352321;
+    font-size: 53px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.con h1 span {
+    color: #a65356;
+    font-style: italic;
+}
+
+.con > p {
+    color: #80645e;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-top: 22px;
+    margin-bottom: 28px;
+    max-width: 520px;
+}
+
+
+
+.home-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.bu {
+    background: #823a36;
+    color: white;
+    border: 2px solid #823a36;
+    border-radius: 30px;
+    padding: 14px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bu:hover {
+    background: #54221f;
+    border-color: #54221f;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.explore-btn {
+    background: transparent;
+    color: #823a36;
+    border: 2px solid #823a36;
+    border-radius: 30px;
+    padding: 14px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: #823a36;
+    color: white;
+}
+
+
+
+.home-features {
+    display: flex;
+    gap: 30px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+}
+
+.home-features div {
+    text-align: center;
+}
+
+.home-features span {
+    font-size: 25px;
+}
+
+.home-features p {
+    color: #80645e;
+    font-size: 13px;
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+
+
+
+.image-section {
+    width: 48%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.image-bg {
+    position: absolute;
+    width: 85%;
+    height: 85%;
+    background: #f2bfc8;
+    border-radius: 30px;
+    transform: rotate(4deg);
+}
+
+.bimg {
+    position: relative;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(100, 45, 45, 0.15);
+    transition: transform 0.4s ease;
+}
+
+.bimg:hover {
+    transform: scale(1.03);
+}
+
+.fresh-badge {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: white;
+    padding: 15px 22px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+
+
+
+.fresh-badge {
+    position: absolute;
+    bottom: 35px;
+    left: -5px;
+    background: white;
+    padding: 15px 22px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.fresh-badge span {
+    font-size: 30px;
+}
+
+.fresh-badge strong {
+    display: block;
+    color: #713c2b;
+    font-size: 14px;
+}
+
+.fresh-badge small {
+    color: #a47769;
+}
+
+
+
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+@media (max-width: 768px) {
+    .bake {
+        flex-direction: column;
+        padding: 45px 20px;
+        text-align: center;
+    }
+
+    .con {
+        width: 100%;
+        padding: 0;
+    }
+
+    .con h1 {
+        font-size: 36px;
+    }
+
+    .con > p {
+        font-size: 14px;
+    }
+
+    .home-buttons,
+    .home-features {
+        justify-content: center;
+    }
+
+    .image-section {
+        width: 100%;
+        margin-top: 40px;
+    }
+
+    .bimg {
+        height: 300px;
+    }
+
+    .fresh-badge {
+        left: 0;
+        bottom: 15px;
+    }
+}

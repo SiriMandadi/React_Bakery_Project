@@ -1,0 +1,18 @@
+button{
+    background-color: #823a36;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+button:hover {
+    background-color: #54221f;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+h3{
+    text-align: center;
+}

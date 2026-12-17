@@ -1,0 +1,136 @@
+.about {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fff5f5;
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.about > h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: #59352f;
+    font-weight: bold;
+}
+
+.about > h1 span {
+    color: #c46b85;
+}
+
+.subtitle {
+    color: #98716f;
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 50px;
+    margin-top: 45px;
+    text-align: left;
+}
+
+.about-img {
+    width: 45%;
+}
+
+.about-img img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 8px 8px 20px rgba(100, 50, 50, 0.15);
+    transition: 0.4s;
+}
+
+.about-img img:hover {
+    transform: scale(1.03);
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-text h2 {
+    color: #823a4a;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #725b55;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.about-text h3 {
+    color: #c46b85;
+    font-family: Georgia, serif;
+    margin-top: 20px;
+}
+
+
+
+.features {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 60px;
+}
+
+.feature-card {
+    flex: 1;
+    background-color: white;
+    padding: 25px 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(100, 50, 50, 0.1);
+    transition: 0.4s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    background-color: #fce3e9;
+}
+
+.feature-card h2 {
+    color: #c46b85;
+    font-size: 35px;
+}
+
+.feature-card h3 {
+    color: #59352f;
+    font-size: 19px;
+}
+
+.feature-card p {
+    color: #80645e;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-img,
+    .about-text {
+        width: 100%;
+    }
+
+    .features {
+        flex-wrap: wrap;
+    }
+
+    .feature-card {
+        flex: 1 1 45%;
+    }
+}
